@@ -2,12 +2,11 @@
   "name": "@figma/my-make-file",
   "private": true,
   "version": "0.0.1",
-  "homepage": ".",
   "type": "module",
   "scripts": {
     "build": "vite build",
     "dev": "vite",
-    "deploy": "gh-pages -d build"
+    "deploy": "gh-pages -d dist -r https://x-access-token:${GITHUB_TOKEN}@github.com/hoshi-boshi/LinkClient.git"
   },
   "dependencies": {
     "@emotion/react": "11.14.0",
